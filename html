@@ -1,11 +1,45 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-<title> Yeezy Safe one </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ye Tracker</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-</body>
 
+<header>
+    <h1>YE TRACKER</h1>
+    <p>THE ULTIMATE YE MUSIC DATABASE</p>
+</header>
+
+<nav>
+    <button onclick="showTab('tracker')">Tracker</button>
+    <button onclick="showTab('bestof')">Best Of</button>
+    <button onclick="showTab('special')">Special</button>
+</nav>
+
+<main>
+    <section id="tracker" class="tab active">
+        <h2>YE TRACKER</h2>
+        <div id="trackerSongs"></div>
+    </section>
+
+    <section id="bestof" class="tab">
+        <h2>BEST OF</h2>
+        <div id="bestSongs"></div>
+    </section>
+
+    <section id="special" class="tab">
+        <h2>SPECIAL</h2>
+        <div id="specialSongs"></div>
+    </section>
+</main>
+
+<footer>
+    YE TRACKER FAN PROJECT
+</footer>
+
+<script src="script.js"></script>
+</body>
 </html>
