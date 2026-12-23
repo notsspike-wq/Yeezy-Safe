@@ -1,0 +1,92 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #101010;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 35px;
+    background: #191919;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 5px;
+    margin: 0;
+}
+
+header p {
+    color: #888;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px;
+    background: #202020;
+}
+
+button {
+    background: #303030;
+    color: white;
+    border: 1px solid #444;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+.tab {
+    display: none;
+}
+
+.tab.active {
+    display: block;
+}
+
+h2 {
+    border-bottom: 1px solid #444;
+    padding-bottom: 12px;
+}
+
+.song {
+    padding: 15px;
+    margin: 8px 0;
+    background: #202020;
+    border: 1px solid #303030;
+}
+
+.song:hover {
+    background: #292929;
+}
+
+.song small {
+    display: block;
+    color: #888;
+    margin-top: 5px;
+}
+
+footer {
+    text-align: center;
+    color: #666;
+    padding: 30px;
+    font-size: 12px;
+}
