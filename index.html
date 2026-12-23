@@ -1,45 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ye Tracker</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ye Archive</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>YE TRACKER</h1>
-    <p>THE ULTIMATE YE MUSIC DATABASE</p>
+<header class="top">
+  <div class="brand">YE <span>ARCHIVE</span></div>
+  <div class="account">
+    <span id="userLabel">Not signed in</span>
+    <button id="authBtn">Sign in</button>
+  </div>
 </header>
 
-<nav>
-    <button onclick="showTab('tracker')">Tracker</button>
-    <button onclick="showTab('bestof')">Best Of</button>
-    <button onclick="showTab('special')">Special</button>
-</nav>
+<div class="toolbar">
+  <input id="search" placeholder="Search songs, albums, eras...">
+  <button id="newPlaylist">+ Playlist</button>
+</div>
+
+<nav id="tabs"></nav>
 
 <main>
-    <section id="tracker" class="tab active">
-        <h2>YE TRACKER</h2>
-        <div id="trackerSongs"></div>
-    </section>
-
-    <section id="bestof" class="tab">
-        <h2>BEST OF</h2>
-        <div id="bestSongs"></div>
-    </section>
-
-    <section id="special" class="tab">
-        <h2>SPECIAL</h2>
-        <div id="specialSongs"></div>
-    </section>
+  <div class="heading">
+    <div>
+      <small>YE MUSIC DATABASE</small>
+      <h1 id="pageTitle">Unreleased</h1>
+    </div>
+    <div id="count"></div>
+  </div>
+  <div id="content"></div>
 </main>
 
-<footer>
-    YE TRACKER FAN PROJECT
-</footer>
+<footer>YE ARCHIVE · FAN PROJECT</footer>
 
-<script src="script.js"></script>
+<div class="player">
+  <img id="playerArt" src="" alt="">
+  <div class="now">
+    <b id="nowTitle">Choose a track</b>
+    <small id="nowAlbum">—</small>
+  </div>
+  <audio id="audio" controls></audio>
+</div>
+
+<dialog id="authDialog">
+  <form method="dialog">
+    <h2>Account</h2>
+    <input id="email" type="email" placeholder="Email" required>
+    <input id="password" type="password"
+      placeholder="Password (6+ characters)" minlength="6" required>
+    <div class="actions">
+      <button type="button" id="signIn">Sign in</button>
+      <button type="button" id="signUp">Create account</button>
+      <button value="cancel">Close</button>
+    </div>
+    <p id="authMessage"></p>
+  </form>
+</dialog>
+
+<dialog id="playlistDialog">
+  <form method="dialog">
+    <h2>New playlist</h2>
+    <input id="playlistName" placeholder="Playlist name" maxlength="60" required>
+    <div class="actions">
+      <button type="button" id="savePlaylist">Create</button>
+      <button value="cancel">Cancel</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+
 </body>
 </html>
